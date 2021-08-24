@@ -1,3 +1,8 @@
+
+<span style="color:orange">
+Here is an example of main for the BATCONNECT data. It plots the voltage and the capacity in function of time for two different for the chosen `current_id`
+</span>.
+
 ```python
 
 from dataset_batconnect_pkg.Functions_BatconnectSortData import *

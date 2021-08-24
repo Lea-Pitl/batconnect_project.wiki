@@ -3,7 +3,8 @@
 Here is an example of main for the LAAS Testbench data. It plots the capacity in function of time for two different temperature tests
 </span>.
 
-
+<br>
+<br>
 
 
 ```python
