@@ -1,7 +1,7 @@
 
-<span style="color:orange">
 Here is an example of main for the BATCONNECT data. It plots the voltage and the capacity in function of time for two different for the chosen `current_id`
-</span>.
+
+<br> 
 
 ```python
 

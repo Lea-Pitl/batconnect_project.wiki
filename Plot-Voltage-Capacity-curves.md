@@ -1,9 +1,6 @@
 
-<span style="color:orange">
-Here is an example of main for the LAAS Testbench data. It plots the capacity in function of time for two different temperature tests
-</span>.
+Here is an example of main for the LAAS Testbench data. It plots the capacity in function of time for two different temperature tests.
 
-<br>
 <br>
 
 
