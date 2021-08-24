@@ -1,3 +1,11 @@
+
+<span style="color:orange">
+Here is an example of main for the LAAS Testbench data. It plots the capacity in function of time for two different temperature tests
+</span>.
+
+
+
+
 ```python
 dic_dataSet1, nbCycle1, nbSeq1 = readFile(file_title1)
 dic_dataSet2, nbCycle2, nbSeq2 = readFile(file_title2)
