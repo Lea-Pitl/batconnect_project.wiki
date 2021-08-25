@@ -1,8 +1,8 @@
 Welcome to the batconnect_project wiki!
 
-In this wiki you will find different code examples of what can be done in this project.
+In this wiki you will find different main code examples of what can be done in this project.
 
-It is seperated according to the data to be processed and studied
+It is seperated according to the data to be processed and studied : LAAS testbench Data or BATCONNECT Data
 
 ### Table of contents
 
